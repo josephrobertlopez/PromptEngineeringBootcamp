@@ -1,4 +1,9 @@
 # Prompt Engineering Bootcamp
+
+> **Status:** Current version of the two-hour prompt engineering workshop. [prompt-kit](https://github.com/josephrobertlopez/prompt-kit) holds the methodology it teaches.
+>
+> **Family:** Prompt engineering
+
 **Professional 2-hour workshop transforming ad-hoc AI prompting → systematic methodology**
 
 ---
